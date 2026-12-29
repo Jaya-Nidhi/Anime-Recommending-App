@@ -1,4 +1,5 @@
 # Anime Recommender
+link: https://6b3371da7029ddb4046d33ed--animesuggestion.netlify.app/
 
 React + Vite + Tailwind app that shows trending anime, lets you filter by genre, and search.
 
